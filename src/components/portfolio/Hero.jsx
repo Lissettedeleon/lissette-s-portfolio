@@ -22,12 +22,6 @@ export default function Hero() {
             Lissette De Leon
           </h1>
 
-          <p className="mt-6 max-w-lg text-lg leading-relaxed text-cream/65">
-            I build things I'd actually want to use — a dessert shop's ordering
-            site, a cloud app for a few terabytes of someone else's clutter,
-            and whatever's next. This is where that work lives.
-          </p>
-
           <div className="mt-9 flex flex-wrap items-center gap-x-7 gap-y-4">
             <a href="/#projects" className="rounded-md bg-cream px-7 py-3.5 text-sm font-semibold text-white transition-opacity hover:opacity-85">
               View Projects
