@@ -2,7 +2,7 @@ import { useEffect } from "react";
 
 const DEFAULT_TITLE = "Lissette De Leon | Portfolio";
 const DEFAULT_DESCRIPTION =
-  "Portfolio of Lissette De Leon, a Computer Science graduate with projects in application testing, QA, cloud storage, API integration, and security assessment.";
+  "Lissette De Leon — a personal portfolio of projects, from a live commercial site to a cloud storage app and a security audit.";
 
 function setMeta(attr, key, content) {
   let el = document.head.querySelector(`meta[${attr}="${key}"]`);
