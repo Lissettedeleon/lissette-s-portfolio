@@ -4,9 +4,7 @@ import { Github } from "lucide-react";
 const LINKS = [
   { label: "Home", href: "/#hero" },
   { label: "Projects", href: "/#projects" },
-  { label: "Experience", href: "/#experience" },
-  { label: "Skills", href: "/#skills" },
-  { label: "About", href: "/#about" },
+  { label: "Contact", href: "/#contact" },
 ];
 
 export default function Navbar() {
