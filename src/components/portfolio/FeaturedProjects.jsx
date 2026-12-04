@@ -8,23 +8,15 @@ import AuditScan from "./audit/AuditScan";
 const PROJECTS = [
   {
     to: "/projects/the-strawberry-shop",
-    type: "Live production | Commercial web application",
     title: "The Strawberry Shop",
-    summary:
-      "Website for a dessert kiosk at Liberty Township Mall in Ohio, built to match the brand and support online ordering, with development managed through GitHub from client requirements to release.",
-    role: "Freelance Developer | August 2026 to Present",
-    tags: "GitHub | Testing before deployment | Toast POS integration in progress",
+    summary: "An online ordering site for a dessert business, built and run end to end.",
     video: "https://media.base44.com/videos/public/6a3e1d18dd902b1f0281e6f2/9d8e3cbc0_strawberry-intro.mp4",
     external: { label: "Visit live site ↗", href: "https://thestrawberryshop.store" },
   },
   {
     to: "/projects/tidyme",
-    type: "Cloud storage application",
-    title: "TidyMe Cloud Storage Application",
-    summary:
-      "Built with a four person team using FlutterFlow, Firebase Authentication, and Google Cloud, managing 3.15 TB across 86,000+ objects.",
-    role: "Secondary Project Lead | UTSA",
-    tags: "FlutterFlow | Firebase Authentication | Google Cloud",
+    title: "TidyMe",
+    summary: "A cloud storage app for sorting life's clutter — 3.15 TB of it, so far.",
     img: "https://img.youtube.com/vi/6j9aHk2kmaw/hqdefault.jpg",
     imgHref: "https://www.youtube.com/watch?v=6j9aHk2kmaw",
     isVideo: true,
@@ -33,12 +25,8 @@ const PROJECTS = [
   },
   {
     to: "/projects/cybersecurity-audit",
-    type: "Security assessment | NDA",
     title: "Cybersecurity Audit",
-    summary:
-      "Led a team of five through a security assessment aligned with the NIST Cybersecurity Framework, covering access controls, security policies, and data protection practices.",
-    role: "Team Lead | Confidential nonprofit",
-    tags: "NIST Cybersecurity Framework | Access controls | Data protection",
+    summary: "A quiet, careful security review for a nonprofit, done under NDA.",
     visual: "audit",
     external: null,
   },
@@ -112,11 +100,8 @@ export default function FeaturedProjects() {
               </Link>
             )}
             <div>
-              <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-rose-dusty">{p.type}</p>
-              <h3 className="mt-3 text-3xl font-bold text-cream">{p.title}</h3>
-              <p className="mt-1 text-sm text-cream/55">{p.role}</p>
+              <h3 className="text-3xl font-bold text-cream">{p.title}</h3>
               <p className="mt-4 max-w-md leading-relaxed text-cream/75">{p.summary}</p>
-              <p className="mt-4 font-mono text-xs text-rose-dusty">{p.tags}</p>
               <div className="mt-6 flex flex-wrap items-center gap-6">
                 <Link
                   to={p.to}
