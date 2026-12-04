@@ -17,13 +17,15 @@ export default function Hero() {
     <section id="hero" className="relative mx-auto flex min-h-screen max-w-6xl flex-col justify-center px-5 pt-24 sm:px-8">
       <div className="grid grid-cols-1 items-center gap-14 lg:grid-cols-[1.15fr_0.85fr]">
         <motion.div initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.55 }}>
-          <h1 className="text-4xl font-bold leading-[1.08] tracking-tight text-cream sm:text-5xl lg:text-6xl">
+          <p className="font-mono text-xs uppercase tracking-[0.3em] text-rose-dusty">Portfolio</p>
+          <h1 className="mt-3 text-4xl font-bold leading-[1.08] tracking-tight text-cream sm:text-5xl lg:text-6xl">
             Lissette De Leon
           </h1>
 
           <p className="mt-6 max-w-lg text-lg leading-relaxed text-cream/65">
-            Computer Science graduate | Application testing, QA, cloud, API, and
-            security projects
+            I build things I'd actually want to use — a dessert shop's ordering
+            site, a cloud app for a few terabytes of someone else's clutter,
+            and whatever's next. This is where that work lives.
           </p>
 
           <div className="mt-9 flex flex-wrap items-center gap-x-7 gap-y-4">
